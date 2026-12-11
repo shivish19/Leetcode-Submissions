@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0072-edit-distance](https://github.com/shivish19/Leetcode-Submissions/tree/master/0072-edit-distance) |
 | [0300-longest-increasing-subsequence](https://github.com/shivish19/Leetcode-Submissions/tree/master/0300-longest-increasing-subsequence) |
+| [0509-fibonacci-number](https://github.com/shivish19/Leetcode-Submissions/tree/master/0509-fibonacci-number) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -60,4 +61,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/shivish19/Leetcode-Submissions/tree/master/0735-asteroid-collision) |
+## Math
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/shivish19/Leetcode-Submissions/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/shivish19/Leetcode-Submissions/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/shivish19/Leetcode-Submissions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->

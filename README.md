@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/shivish19/Leetcode-Submissions/tree/master/0300-longest-increasing-subsequence) |
 | [0496-next-greater-element-i](https://github.com/shivish19/Leetcode-Submissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shivish19/Leetcode-Submissions/tree/master/0503-next-greater-element-ii) |
+| [0704-binary-search](https://github.com/shivish19/Leetcode-Submissions/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/shivish19/Leetcode-Submissions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/shivish19/Leetcode-Submissions/tree/master/0739-daily-temperatures) |
 | [0912-sort-an-array](https://github.com/shivish19/Leetcode-Submissions/tree/master/0912-sort-an-array) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/shivish19/Leetcode-Submissions/tree/master/0300-longest-increasing-subsequence) |
+| [0704-binary-search](https://github.com/shivish19/Leetcode-Submissions/tree/master/0704-binary-search) |
 ## Dynamic Programming
 |  |
 | ------- |

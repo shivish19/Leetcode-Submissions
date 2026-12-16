@@ -89,9 +89,7 @@ class Solution {
 public:
     long long subArrayRanges(vector<int>& nums) {
         int n=nums.size();
-        ll submax=sumsubarraymax(nums,n);
-        ll submin=sumsubarraymin(nums,n);
-        return submax-submin;
+        return sumsubarraymax(nums, n) - sumsubarraymin(nums, n);
 
         
     }

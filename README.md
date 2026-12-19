@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/shivish19/Leetcode-Submissions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/shivish19/Leetcode-Submissions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0189-rotate-array](https://github.com/shivish19/Leetcode-Submissions/tree/master/0189-rotate-array) |
+| [0239-sliding-window-maximum](https://github.com/shivish19/Leetcode-Submissions/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/shivish19/Leetcode-Submissions/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/shivish19/Leetcode-Submissions/tree/master/0300-longest-increasing-subsequence) |
 | [0496-next-greater-element-i](https://github.com/shivish19/Leetcode-Submissions/tree/master/0496-next-greater-element-i) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/shivish19/Leetcode-Submissions/tree/master/0239-sliding-window-maximum) |
 | [0912-sort-an-array](https://github.com/shivish19/Leetcode-Submissions/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
@@ -134,4 +136,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/shivish19/Leetcode-Submissions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0239-sliding-window-maximum](https://github.com/shivish19/Leetcode-Submissions/tree/master/0239-sliding-window-maximum) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/shivish19/Leetcode-Submissions/tree/master/0239-sliding-window-maximum) |
+## Sliding Window
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/shivish19/Leetcode-Submissions/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/shivish19/Leetcode-Submissions/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->

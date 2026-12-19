@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/shivish19/Leetcode-Submissions/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/shivish19/Leetcode-Submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/shivish19/Leetcode-Submissions/tree/master/0912-sort-an-array) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/shivish19/Leetcode-Submissions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/shivish19/Leetcode-Submissions/tree/master/2104-sum-of-subarray-ranges) |
 ## Binary Search
 |  |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/shivish19/Leetcode-Submissions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/shivish19/Leetcode-Submissions/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/shivish19/Leetcode-Submissions/tree/master/0907-sum-of-subarray-minimums) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/shivish19/Leetcode-Submissions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/shivish19/Leetcode-Submissions/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/shivish19/Leetcode-Submissions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/shivish19/Leetcode-Submissions/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/shivish19/Leetcode-Submissions/tree/master/0907-sum-of-subarray-minimums) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/shivish19/Leetcode-Submissions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2104-sum-of-subarray-ranges](https://github.com/shivish19/Leetcode-Submissions/tree/master/2104-sum-of-subarray-ranges) |
 ## Simulation
 |  |

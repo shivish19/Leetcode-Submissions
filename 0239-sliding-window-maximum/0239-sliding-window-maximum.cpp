@@ -19,16 +19,11 @@ public:
         for(int i=0; i<n-k+1; i++){
             int mx=nums[i];
             int j=i;
-
-            if(ngi[i]<i+k){
-                while(j<i+k){
-                    mx=nums[j];
-                    j=ngi[j];
-                }
-                ans.push_back(mx);
-            }else{
-                ans.push_back(mx);
+            while(j<i+k){
+                mx=nums[j];
+                j=ngi[j];
             }
+            ans.push_back(mx);
         }
         return ans;
     }

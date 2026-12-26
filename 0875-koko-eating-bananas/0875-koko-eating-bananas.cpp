@@ -10,8 +10,9 @@ public:
             // condition;
             long long th=0;
             for(int i=0; i<piles.size(); i++){
-                long long  r=ceil(piles[i]*1.0/mid);
-                th+=r;
+                long long  r=piles[i]/mid;
+                if (piles[i]%mid==0) th+=r;
+                else th+=r+1;
             }
             if(th<=h){
                 ans=mid;

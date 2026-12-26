@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/shivish19/Leetcode-Submissions/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/shivish19/Leetcode-Submissions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/shivish19/Leetcode-Submissions/tree/master/0739-daily-temperatures) |
+| [0875-koko-eating-bananas](https://github.com/shivish19/Leetcode-Submissions/tree/master/0875-koko-eating-bananas) |
 | [0907-sum-of-subarray-minimums](https://github.com/shivish19/Leetcode-Submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/shivish19/Leetcode-Submissions/tree/master/0912-sort-an-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/shivish19/Leetcode-Submissions/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/shivish19/Leetcode-Submissions/tree/master/0300-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/shivish19/Leetcode-Submissions/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/shivish19/Leetcode-Submissions/tree/master/0875-koko-eating-bananas) |
 ## Dynamic Programming
 |  |
 | ------- |
